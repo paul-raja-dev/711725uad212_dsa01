@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "5c333442043fa99de9961b6309f776988506666d8c561567c340b93c9ecd1f5c",
-  "log_head_seq": 22,
-  "previous_commit": "189d88c38115eaf16092420d652e042cfe1a5c85",
-  "previous_snapshot_hash": "f9c10bc216faee83ef06dee7b1fa1c2a8f3a252096c4c8d1ca6786f718068fbc",
+  "log_head_hash": "41550895484898d85ff933db0abf6e2a969e57cdfe8ccf07d8e924bdd30ef99c",
+  "log_head_seq": 23,
+  "previous_commit": "65818834a28c378f080d8a3e2c8c5f2aacdef162",
+  "previous_snapshot_hash": "1ae5fcd9a2230e81a9f8a75e6d9691a71a63faadb2166821ef195e76f69ded71",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "1f5f3bfa-0030-4bfc-9198-44ce3e09381f",
+  "snapshot_id": "c009e58f-a45b-41ab-950b-57e8da8dc43a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -164,9 +164,12 @@
           },
           {
             "activity_id": "m2-fix-palindrome",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-fix-window",
@@ -220,7 +223,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 3,
+        "activities_passed": 4,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -594,7 +597,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 120
+    "xp_total": 128
   },
   "work_files": []
 }
