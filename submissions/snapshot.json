@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "c98d7c1f4224d34dbba9c893278c970da69abd960ad2e1c8282e894ecec93495",
-  "log_head_seq": 77,
-  "previous_commit": "964d94267181ec7ea89de6af92f8cef29c5103ce",
-  "previous_snapshot_hash": "c527ac22546e49e5db631fd86b0c68aad0d08a80e992c2b6718e7fca28059da7",
+  "log_head_hash": "4f360bcb12f43ed0c4177c5b60022cd0e69ffaeab710996979a58a7a940815f0",
+  "log_head_seq": 78,
+  "previous_commit": "8df21c232dc9dfa04ee45eb6fe62e0b75d07fedd",
+  "previous_snapshot_hash": "1c248689d925a4c82fe3e22bba794013db2a5122e4a6f5e3c7ba9cca5b3906ff",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "76399a17-d26a-43cc-ae3f-69c1141c63cb",
+  "snapshot_id": "a978ce6a-d64a-4561-8583-a3aa8fed8f9f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -578,9 +578,12 @@
           },
           {
             "activity_id": "m5-predict-unwind",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-tree-depth",
@@ -589,7 +592,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -705,7 +708,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 399
+    "xp_total": 405
   },
   "work_files": []
 }
