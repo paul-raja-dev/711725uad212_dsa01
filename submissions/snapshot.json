@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "210ceaff89260f66c1b347b8cd7a0f86d8af531736fe7ff0ab23bd098687e275",
-  "log_head_seq": 24,
-  "previous_commit": "701126234b8fea2d7df02aca2325111feb0e131e",
-  "previous_snapshot_hash": "a5cea9a7dbec484726d7cef487b9cb342367c07c3ff7efe017217beeddb2da98",
+  "log_head_hash": "e63af33fddb043eb101f53c37dee4f6731e4785a2add6de0791bac9850b825b3",
+  "log_head_seq": 25,
+  "previous_commit": "a04729037dbba7ce92539a7fb8e213509c08fab4",
+  "previous_snapshot_hash": "b1c4986ef4c093c6e2571e432d3119d9c54eeb38f795ee8c7387f696fe20e3ac",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "18cc46f3-d45f-4a96-a25f-44847bd326e6",
+  "snapshot_id": "c341c0dd-4cdd-4f33-b54b-c78b865eadef",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -158,9 +158,12 @@
           },
           {
             "activity_id": "m2-fill-window",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-fix-palindrome",
@@ -226,7 +229,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -600,7 +603,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 136
+    "xp_total": 144
   },
   "work_files": []
 }
