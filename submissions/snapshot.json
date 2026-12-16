@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "fce0be8b72cdf28c56f27f1e476dc8b234a574d8b74f68cbcc3fd4aeaae5d9f6",
-  "log_head_seq": 30,
-  "previous_commit": "54944d7a0fa33e4f5e1b4aaf0a73d14ffdaee4fb",
-  "previous_snapshot_hash": "1ffc718184a066058dcd46ee1f8ec6f69137024e5ee6509a6d75852f25002c60",
+  "log_head_hash": "793704f67680f70861cb5fd164d28632fca2197749744bdc21fd9fefc662cfd1",
+  "log_head_seq": 31,
+  "previous_commit": "c8aa6b00453fc5142d65a9c9d3d4d050c5d3d919",
+  "previous_snapshot_hash": "a72e516c4273ddff161f60be3920e506d3a072d462afd1ec13206a55343abe6b",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ee6618f1-67ea-4f40-a105-5b4e0541e1c3",
+  "snapshot_id": "7852279e-1cae-46a8-8293-5dd2ae5d5641",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -140,9 +140,12 @@
         "activities": [
           {
             "activity_id": "m2-check-bigo",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-check-clue",
@@ -244,7 +247,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 11,
+        "activities_passed": 12,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -618,7 +621,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 184
+    "xp_total": 192
   },
   "work_files": []
 }
