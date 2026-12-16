@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "21a9ad8389240e56b0d96a205614f4df04829b84b92fe3a1db02e9a933b17ccd",
-  "log_head_seq": 83,
-  "previous_commit": "1d55608edf1935905611b21d99bf4e1a5274f837",
-  "previous_snapshot_hash": "de409853636dad520bacf1d03357167acaac1875719021ee70fb0612f1b0659b",
+  "log_head_hash": "1499ee4bb0e831ec75887c00370221f65956e694fb909fab6fb70fc3a65cc202",
+  "log_head_seq": 84,
+  "previous_commit": "e1ebb326e9d254db260684bbed603536fab3ee8c",
+  "previous_snapshot_hash": "a2b21f2b40249046af3937d435cff93503c59764eb6a00fc57c3bb0d07cc8e1d",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7f7687d5-3a22-41e5-b66c-693927c32f71",
+  "snapshot_id": "ffc9d659-c83d-4c51-8c1b-3dec7ee1ce21",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -524,9 +524,12 @@
           },
           {
             "activity_id": "m5-flood-fill",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-flood-fill-bfs",
@@ -607,7 +610,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -723,7 +726,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 435
+    "xp_total": 441
   },
   "work_files": []
 }
