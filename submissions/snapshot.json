@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "d82f85d82aaaebf0c093279a8afe178426f488fd467f9b5294b3cdf9764ca031",
-  "log_head_seq": 91,
-  "previous_commit": "db58af9c401efb1ce92b820f4e1afe548680c086",
-  "previous_snapshot_hash": "a0de384aaeca78fa89c2874d9ab92018ee9be33fc3df94b7ec27cb13fa31feb6",
+  "log_head_hash": "fbc1891d3a0bc1b952d494b5688bb738a9c942362faa11a1a03fb30833a5c542",
+  "log_head_seq": 98,
+  "previous_commit": "d644de4b62d512a1e917fa0fd16bfc47eeb1b201",
+  "previous_snapshot_hash": "6cfcb64f8a9e08d2a8f149fae7594ba7a2db9fd5645981ddf6372bffa10673b4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "769c7399-40fb-4b54-a0f3-2e68afb4db15",
+  "snapshot_id": "7b2fe5ff-59e2-4331-a031-915d882aaf16",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -633,7 +633,10 @@
         ],
         "activities_passed": 16,
         "activities_total": 16,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 70,
+          "score": 70
+        },
         "module_id": "m5-recursion-trees-grids"
       },
       {
