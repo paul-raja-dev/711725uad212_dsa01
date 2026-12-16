@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "f8d6116ab1e31aeb7329e3c2d28706b77a3ee60800b6679b0d48a5860920b982",
-  "log_head_seq": 107,
-  "previous_commit": "bd2ffabb38b33ef333d9bd5cb80a62aaf2c5a4c8",
-  "previous_snapshot_hash": "775c2ab17a968ca6adc84c2a715e0d340a9787cc7671afba26223411a9f59ad8",
+  "log_head_hash": "771c58af502a6c62cd03f8930c2687a5b7dead27c08b4a68000b4bad97555d61",
+  "log_head_seq": 108,
+  "previous_commit": "edddcfae460c2200e074013460b078c09f12fdd8",
+  "previous_snapshot_hash": "56cf84c89a24c75d86a5fb3ef29b2a29cb915495111e8e5a10f10156cb0678be",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "bd561dab-80bf-4382-8224-dc40302b88a2",
+  "snapshot_id": "efe9897c-9a9d-47cf-ad8d-abcc3e8ffbf9",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -643,9 +643,12 @@
         "activities": [
           {
             "activity_id": "m6-climbing-stairs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-match-clues",
@@ -771,13 +774,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 528
+    "xp_total": 533
   },
   "work_files": []
 }
