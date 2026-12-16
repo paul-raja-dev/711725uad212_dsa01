@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "5e83bc3cfd48388d8d081e07d1e442287236cb449446ec53dfbd093844315712",
-  "log_head_seq": 112,
-  "previous_commit": "7bcf0d67f1146cb1ca8d1ffd8cb307e73ad1cf9c",
-  "previous_snapshot_hash": "491df697abd302061b023321c435cd07e5249aef85fb5af993df55406708a2af",
+  "log_head_hash": "6293e6c770ad48f214feea546b1c5179addd0ff07cd72edc9a4a2a20a3edc09b",
+  "log_head_seq": 113,
+  "previous_commit": "0f29348407e7331dc4786ee2e44309baad2fa67a",
+  "previous_snapshot_hash": "564111a19798ae4f06e251333119a8d793517985ba2bca56bf7359f5a8a8ab20",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "911302f7-d67a-4ffa-8703-60a2dcefa392",
+  "snapshot_id": "24a78ac7-22cb-4425-9556-45f322e14365",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -685,9 +685,12 @@
           },
           {
             "activity_id": "m6-quiz-bfs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-quiz-bigo",
@@ -786,13 +789,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 14,
+        "activities_passed": 15,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 553
+    "xp_total": 558
   },
   "work_files": []
 }
