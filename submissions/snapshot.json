@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "1499ee4bb0e831ec75887c00370221f65956e694fb909fab6fb70fc3a65cc202",
-  "log_head_seq": 84,
-  "previous_commit": "e1ebb326e9d254db260684bbed603536fab3ee8c",
-  "previous_snapshot_hash": "a2b21f2b40249046af3937d435cff93503c59764eb6a00fc57c3bb0d07cc8e1d",
+  "log_head_hash": "570e0cf0e0853a9642752e03e99c4e54c68531de357062da4688101dbb91c33a",
+  "log_head_seq": 85,
+  "previous_commit": "6f979ae31ae611e848c48a995ea265fbcc53b4d2",
+  "previous_snapshot_hash": "95298d58608eb15c189ce8e11b1556ee119978476d3644222352dd3ab6669fc0",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ffc9d659-c83d-4c51-8c1b-3dec7ee1ce21",
+  "snapshot_id": "f52e1017-a20a-4c63-8a5f-fb0b314976cd",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -563,9 +563,12 @@
           },
           {
             "activity_id": "m5-order-bfs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-power-of-two",
@@ -610,7 +613,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -726,7 +729,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 441
+    "xp_total": 447
   },
   "work_files": []
 }
