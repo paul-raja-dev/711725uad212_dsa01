@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "771c58af502a6c62cd03f8930c2687a5b7dead27c08b4a68000b4bad97555d61",
-  "log_head_seq": 108,
-  "previous_commit": "edddcfae460c2200e074013460b078c09f12fdd8",
-  "previous_snapshot_hash": "56cf84c89a24c75d86a5fb3ef29b2a29cb915495111e8e5a10f10156cb0678be",
+  "log_head_hash": "a01d04b6678db9ecff61e91fa552543a6494a16097bc3c6779d4450cec23da81",
+  "log_head_seq": 109,
+  "previous_commit": "1174a4ed2d2034ad3c3998795b948f229d7a67a5",
+  "previous_snapshot_hash": "9837e7f87413571b2913eff42a1ad9a8481079014460d13365db938136fd8317",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "efe9897c-9a9d-47cf-ad8d-abcc3e8ffbf9",
+  "snapshot_id": "24dc6a7c-6bc3-47c4-912b-fb2af0e82217",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -691,9 +691,12 @@
           },
           {
             "activity_id": "m6-quiz-bigo",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-quiz-predict",
@@ -774,13 +777,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 10,
+        "activities_passed": 11,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 533
+    "xp_total": 538
   },
   "work_files": []
 }
