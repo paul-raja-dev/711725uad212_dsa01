@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "ee43968e611d272aaa71245be992894e8d4d9f0731aa03ba748ea17733a2b436",
-  "log_head_seq": 21,
-  "previous_commit": "829d587016be273ef0651307c3b3f685bb9f30b0",
-  "previous_snapshot_hash": "d255e49bea2ac35ef0cf9773065550cf4a48fa2848909f48d95eeaa9c2b4ce2f",
+  "log_head_hash": "5c333442043fa99de9961b6309f776988506666d8c561567c340b93c9ecd1f5c",
+  "log_head_seq": 22,
+  "previous_commit": "189d88c38115eaf16092420d652e042cfe1a5c85",
+  "previous_snapshot_hash": "f9c10bc216faee83ef06dee7b1fa1c2a8f3a252096c4c8d1ca6786f718068fbc",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "657f9684-95e9-46eb-84ac-3f7662f26e62",
+  "snapshot_id": "1f5f3bfa-0030-4bfc-9198-44ce3e09381f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -206,9 +206,12 @@
           },
           {
             "activity_id": "m2-valid-palindrome",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-window-clues",
@@ -217,7 +220,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -591,7 +594,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 112
+    "xp_total": 120
   },
   "work_files": []
 }
