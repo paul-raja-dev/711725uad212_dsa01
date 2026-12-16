@@ -6,13 +6,13 @@
   "generated_at": "2026-12-16T10:34:45Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [],
-  "log_head_hash": "44a7c7d361829486870d0459a1f41b291ea1192b292bd8cc7db0c803e4c45f03",
-  "log_head_seq": 38,
-  "previous_commit": "6b8e1ce0890cfafb758112b4195fc75323cd0f07",
-  "previous_snapshot_hash": "3813585a4dd3750352252e9fce26340956a5e4872f80cde2bc80977f10fd0fff",
+  "log_head_hash": "fde8213fc141ac37ce57f3b5b72f82886f4701ae0c217064d247823c00b8d2c1",
+  "log_head_seq": 39,
+  "previous_commit": "507cc2a5ed0628073f9768a2637fd19b56f13d2b",
+  "previous_snapshot_hash": "599227e84461a338fb6bc1688e2e870639b555a839c1697a07a7cb4cb8157614",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "888a022d-c83a-4490-ac00-ecdb5655b366",
+  "snapshot_id": "a71ab7fa-1ebe-4b95-b0f8-d01a94e84e4d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
@@ -319,9 +319,12 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-valid-parentheses",
@@ -330,7 +333,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m3-stack-queue"
@@ -624,7 +627,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 192
+    "xp_total": 200
   },
   "work_files": []
 }
