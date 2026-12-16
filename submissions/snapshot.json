@@ -3,27 +3,36 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:24:48Z",
+  "generated_at": "2026-12-16T10:27:42Z",
   "installation_id": "48401508-914b-4c64-b6b5-10c161cbbe02",
   "integrity_flags": [
     {
       "detected_at": "2026-12-16T10:24:47Z",
       "flag_uid": "db-restore-575813c3-e032-4668-aa19-4fdaa7be0dd8",
+      "frozen_xp": 0,
+      "kind": "local_db_modified",
+      "voided_assessments": 0,
+      "window_end": "2026-12-16T10:24:47Z",
+      "window_start": "2026-12-16T10:24:29Z"
+    },
+    {
+      "detected_at": "2026-12-16T10:27:42Z",
+      "flag_uid": "db-restore-d86fea19-e49a-4c48-a23a-3e397aa07fa5",
       "frozen_xp": 568,
       "kind": "local_db_modified",
       "voided_assessments": 6,
-      "window_end": "2026-12-16T10:24:47Z",
-      "window_start": "2026-12-16T10:24:29Z"
+      "window_end": "2026-12-16T10:27:42Z",
+      "window_start": "2026-12-16T10:27:27Z"
     }
   ],
-  "log_head_hash": "accde5aad638bc2eb4ae95aaa1495c1529d984c0d27ece0931927ac0f95a3837",
+  "log_head_hash": "84d3cd77a9c199e3bbf5045d099dfbfeaf24784a83f0b92143d6a132ebc225da",
   "log_head_seq": 128,
-  "previous_commit": "9f3d08ed8caee81b1d5819b94c9c596f1df49b2e",
-  "previous_snapshot_hash": "be7c876cd1ba1d3c918d32bcacf97a2668ab32f73849103c10e019cb8a6a7fbc",
-  "restore_of": "9f3d08ed8caee81b1d5819b94c9c596f1df49b2e",
+  "previous_commit": "5ef7f899e43c610f7b94e5b340fe4cb8c406d9b4",
+  "previous_snapshot_hash": "f500bb71ab0b842a1052c32841c8662342562b3aac6b3a2a2753ca9937435564",
+  "restore_of": "5ef7f899e43c610f7b94e5b340fe4cb8c406d9b4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "d86fea19-e49a-4c48-a23a-3e397aa07fa5",
+  "snapshot_id": "551711cd-1971-4205-9db7-4c830b3b42ef",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [],
